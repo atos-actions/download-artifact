@@ -1,3 +1,10 @@
+## [2.2.36](https://github.com/atos-actions/download-artifact/compare/v2.2.35...v2.2.36) (2026-12-02)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump the commitlint group with 2 updates ([#325](https://github.com/atos-actions/download-artifact/issues/325)) ([300057b](https://github.com/atos-actions/download-artifact/commit/300057b0b5eae86e93e4beab95571e4bf0f52292))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#326](https://github.com/atos-actions/download-artifact/issues/326)) ([6d2c12b](https://github.com/atos-actions/download-artifact/commit/6d2c12ba37894a84333ef59bb1c2f064a49c30ef))
+
 ## [2.2.35](https://github.com/atos-actions/download-artifact/compare/v2.2.34...v2.2.35) (2026-11-30)
 
 ### Dependencies and Other Build Updates

@@ -1,3 +1,9 @@
+## [2.2.37](https://github.com/atos-actions/download-artifact/compare/v2.2.36...v2.2.37) (2026-12-06)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 4 updates ([#327](https://github.com/atos-actions/download-artifact/issues/327)) ([7b18010](https://github.com/atos-actions/download-artifact/commit/7b180105e2f810e8a2224d3ac7de3fcedc06dec1))
+
 ## [2.2.36](https://github.com/atos-actions/download-artifact/compare/v2.2.35...v2.2.36) (2026-12-02)
 
 ### Dependencies and Other Build Updates

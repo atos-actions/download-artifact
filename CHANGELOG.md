@@ -1,3 +1,9 @@
+## [2.2.38](https://github.com/atos-actions/download-artifact/compare/v2.2.37...v2.2.38) (2026-12-10)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump semantic-release from 26.0.1 to 26.0.2 in the semantic-release group ([#330](https://github.com/atos-actions/download-artifact/issues/330)) ([dc55e51](https://github.com/atos-actions/download-artifact/commit/dc55e511eaeca064a9ca188a38c39e3ff460308b))
+
 ## [2.2.37](https://github.com/atos-actions/download-artifact/compare/v2.2.36...v2.2.37) (2026-12-06)
 
 ### Dependencies and Other Build Updates
